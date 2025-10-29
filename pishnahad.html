@@ -82,144 +82,158 @@
             backdrop-filter: blur(10px);
             border-radius: 20px;
         }
+
+        /* بهبود ریسپانسیو */
+        @media (max-width: 768px) {
+            .text-7xl { font-size: 3rem; }
+            .text-5xl { font-size: 2.5rem; }
+            .text-4xl { font-size: 2rem; }
+            .text-3xl { font-size: 1.75rem; }
+            .py-16 { padding-top: 3rem; padding-bottom: 3rem; }
+            .px-6 { padding-left: 1rem; padding-right: 1rem; }
+        }
     </style>
   <style>@view-transition { navigation: auto; }</style>
   <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
   <script src="/_sdk/element_sdk.js" type="text/javascript"></script>
  </head>
  <body class="bg-gray-50"><!-- Header -->
-  <header class="gradient-bg text-white py-16">
-   <div class="container mx-auto px-6 text-center">
-    <h1 class="text-5xl md:text-7xl font-bold mb-6">🏠 مسکن‌یاب</h1>
-    <p class="text-2xl md:text-3xl mb-8 opacity-90">نسل جدید پلتفرم‌های املاک ایران</p>
-    <div class="bg-white/20 backdrop-blur-sm rounded-2xl p-6 max-w-2xl mx-auto">
-     <p class="text-xl font-medium">از صفر تا دیوار املاک ایران - مسیر کامل توسعه</p>
+  <header class="gradient-bg text-white py-12 md:py-16">
+   <div class="container mx-auto px-4 md:px-6 text-center">
+    <h1 class="text-4xl md:text-5xl lg:text-7xl font-bold mb-6">🏠 مسکن‌یاب</h1>
+    <p class="text-xl md:text-2xl lg:text-3xl mb-8 opacity-90">نسل جدید پلتفرم‌های املاک ایران</p>
+    <div class="bg-white/20 backdrop-blur-sm rounded-2xl p-4 md:p-6 max-w-2xl mx-auto mb-8">
+     <p class="text-lg md:text-xl font-medium">از صفر تا دیوار املاک ایران - مسیر کامل توسعه</p>
+    </div>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center items-center"><a href="https://mhmdshbni80.github.io/mohammad-shabani-portfolio/" target="_blank" rel="noopener noreferrer" class="bg-white text-purple-600 px-4 md:px-6 py-3 rounded-xl font-bold text-base md:text-lg hover:bg-gray-100 transition-all duration-300 transform hover:scale-105 shadow-lg"> 👨‍💻 مشاهده پورتفولیو فریلنسر </a>
+     <div class="text-white/80 text-sm text-center flex items-center gap-2"><span class="text-2xl">←</span> نمونه کارهای قبلی و تخصص‌ها
+     </div>
     </div>
    </div>
   </header><!-- Executive Summary -->
-  <section class="py-16 bg-white">
-   <div class="container mx-auto px-6">
-    <div class="text-center mb-12">
-     <h2 class="text-4xl font-bold text-gray-800 mb-4">خلاصه اجرایی</h2>
+  <section class="py-12 md:py-16 bg-white">
+   <div class="container mx-auto px-4 md:px-6">
+    <div class="text-center mb-8 md:mb-12">
+     <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">خلاصه اجرایی</h2>
      <div class="w-24 h-1 bg-gradient-to-r from-blue-500 to-purple-600 mx-auto"></div>
     </div>
-    <div class="grid md:grid-cols-3 gap-8">
-     <div class="text-center p-8 rounded-2xl card-shadow hover-scale">
-      <div class="text-5xl mb-4">
+    <div class="grid md:grid-cols-3 gap-6 md:gap-8">
+     <div class="text-center p-6 md:p-8 rounded-2xl card-shadow hover-scale">
+      <div class="text-4xl md:text-5xl mb-4">
        🎯
       </div>
-      <h3 class="text-2xl font-bold mb-4 text-gray-800">هدف</h3>
+      <h3 class="text-xl md:text-2xl font-bold mb-4 text-gray-800">هدف</h3>
       <p class="text-gray-600">ایجاد بزرگترین پلتفرم املاک ایران با هوش مصنوعی</p>
      </div>
-     <div class="text-center p-8 rounded-2xl card-shadow hover-scale">
-      <div class="text-5xl mb-4">
+     <div class="text-center p-6 md:p-8 rounded-2xl card-shadow hover-scale">
+      <div class="text-4xl md:text-5xl mb-4">
        💰
       </div>
-      <h3 class="text-2xl font-bold mb-4 text-gray-800">درآمد</h3>
+      <h3 class="text-xl md:text-2xl font-bold mb-4 text-gray-800">درآمد</h3>
       <p class="text-gray-600">مدل کسب‌وکار چندگانه با پتانسیل میلیاردی</p>
      </div>
-     <div class="text-center p-8 rounded-2xl card-shadow hover-scale">
-      <div class="text-5xl mb-4">
+     <div class="text-center p-6 md:p-8 rounded-2xl card-shadow hover-scale">
+      <div class="text-4xl md:text-5xl mb-4">
        🚀
       </div>
-      <h3 class="text-2xl font-bold mb-4 text-gray-800">رشد</h3>
+      <h3 class="text-xl md:text-2xl font-bold mb-4 text-gray-800">رشد</h3>
       <p class="text-gray-600">توسعه مرحله‌ای از محلی تا ملی</p>
      </div>
     </div>
    </div>
   </section><!-- Market Analysis -->
-  <section class="py-16 bg-gray-100">
-   <div class="container mx-auto px-6">
-    <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">تحلیل بازار</h2>
-    <div class="grid md:grid-cols-2 gap-12 items-center">
+  <section class="py-12 md:py-16 bg-gray-100">
+   <div class="container mx-auto px-4 md:px-6">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-8 md:mb-12 text-gray-800">تحلیل بازار</h2>
+    <div class="grid lg:grid-cols-2 gap-8 md:gap-12 items-center">
      <div>
-      <h3 class="text-3xl font-bold mb-6 text-gray-800">چرا الان؟</h3>
+      <h3 class="text-2xl md:text-3xl font-bold mb-6 text-gray-800">چرا الان؟</h3>
       <div class="space-y-4">
        <div class="flex items-center p-4 bg-white rounded-lg card-shadow">
-        <div class="text-3xl ml-4">
+        <div class="text-2xl md:text-3xl ml-4">
          📈
         </div>
         <div>
-         <h4 class="font-bold text-lg">بازار ۵۰۰ هزار میلیارد تومانی</h4>
-         <p class="text-gray-600">معاملات سالانه املاک ایران</p>
+         <h4 class="font-bold text-base md:text-lg">بازار ۵۰۰ هزار میلیارد تومانی</h4>
+         <p class="text-gray-600 text-sm md:text-base">معاملات سالانه املاک ایران</p>
         </div>
        </div>
        <div class="flex items-center p-4 bg-white rounded-lg card-shadow">
-        <div class="text-3xl ml-4">
+        <div class="text-2xl md:text-3xl ml-4">
          🏢
         </div>
         <div>
-         <h4 class="font-bold text-lg">۲۰,۰۰۰+ دفتر املاک</h4>
-         <p class="text-gray-600">در سراسر کشور فعال</p>
+         <h4 class="font-bold text-base md:text-lg">۲۰,۰۰۰+ دفتر املاک</h4>
+         <p class="text-gray-600 text-sm md:text-base">در سراسر کشور فعال</p>
         </div>
        </div>
        <div class="flex items-center p-4 bg-white rounded-lg card-shadow">
-        <div class="text-3xl ml-4">
+        <div class="text-2xl md:text-3xl ml-4">
          📱
         </div>
         <div>
-         <h4 class="font-bold text-lg">۷۰% جستجوی آنلاین</h4>
-         <p class="text-gray-600">خریداران از اینترنت شروع می‌کنند</p>
+         <h4 class="font-bold text-base md:text-lg">۷۰% جستجوی آنلاین</h4>
+         <p class="text-gray-600 text-sm md:text-base">خریداران از اینترنت شروع می‌کنند</p>
         </div>
        </div>
       </div>
      </div>
-     <div class="roi-chart p-8">
-      <h3 class="text-2xl font-bold mb-6 text-center text-gray-800">پیش‌بینی درآمد</h3>
+     <div class="roi-chart p-6 md:p-8">
+      <h3 class="text-xl md:text-2xl font-bold mb-6 text-center text-gray-800">پیش‌بینی درآمد</h3>
       <canvas id="revenueChart" width="400" height="300"></canvas>
      </div>
     </div>
    </div>
   </section><!-- Development Phases -->
-  <section class="py-16 bg-white">
-   <div class="container mx-auto px-6">
-    <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">مراحل توسعه</h2>
-    <div class="space-y-8"><!-- Phase 1: Beta -->
-     <div class="phase-card bg-white p-8 rounded-2xl card-shadow border-blue-500">
+  <section class="py-12 md:py-16 bg-white">
+   <div class="container mx-auto px-4 md:px-6">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-8 md:mb-12 text-gray-800">مراحل توسعه</h2>
+    <div class="space-y-6 md:space-y-8"><!-- Phase 1: Beta -->
+     <div class="phase-card bg-white p-6 md:p-8 rounded-2xl card-shadow border-blue-500">
       <div class="flex items-center mb-6">
-       <div class="bg-blue-500 text-white w-12 h-12 rounded-full flex items-center justify-center text-xl font-bold ml-4">
+       <div class="bg-blue-500 text-white w-10 h-10 md:w-12 md:h-12 rounded-full flex items-center justify-center text-lg md:text-xl font-bold ml-4">
         ۱
        </div>
        <div>
-        <h3 class="text-2xl font-bold text-gray-800">فاز بتا - پایه‌گذاری</h3>
-        <p class="text-gray-600">مدت: ۳ ماه | بودجه: ۵۰ میلیون تومان</p>
+        <h3 class="text-xl md:text-2xl font-bold text-gray-800">فاز بتا - پایه‌گذاری</h3>
+        <p class="text-gray-600 text-sm md:text-base">مدت: ۳ ماه | بودجه: ۵۰ میلیون تومان</p>
        </div>
       </div>
-      <div class="grid md:grid-cols-2 gap-8">
+      <div class="grid lg:grid-cols-2 gap-6 md:gap-8">
        <div>
-        <h4 class="text-xl font-bold mb-4 text-blue-600">ویژگی‌های کلیدی:</h4>
+        <h4 class="text-lg md:text-xl font-bold mb-4 text-blue-600">ویژگی‌های کلیدی:</h4>
         <ul class="space-y-2">
-         <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> سیستم جستجوی هوشمند</li>
-         <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> فیلترهای پیشرفته</li>
-         <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> نقشه تعاملی</li>
-         <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> سیستم تماس مستقیم</li>
-         <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> پنل مدیریت املاک</li>
+         <li class="flex items-center text-sm md:text-base"><span class="text-green-500 ml-2">✓</span> سیستم جستجوی هوشمند</li>
+         <li class="flex items-center text-sm md:text-base"><span class="text-green-500 ml-2">✓</span> فیلترهای پیشرفته</li>
+         <li class="flex items-center text-sm md:text-base"><span class="text-green-500 ml-2">✓</span> نقشه تعاملی</li>
+         <li class="flex items-center text-sm md:text-base"><span class="text-green-500 ml-2">✓</span> سیستم تماس مستقیم</li>
+         <li class="flex items-center text-sm md:text-base"><span class="text-green-500 ml-2">✓</span> پنل مدیریت املاک</li>
         </ul>
        </div>
        <div>
-        <h4 class="text-xl font-bold mb-4 text-blue-600">اهداف:</h4>
+        <h4 class="text-lg md:text-xl font-bold mb-4 text-blue-600">اهداف:</h4>
         <ul class="space-y-2">
-         <li class="flex items-center"><span class="text-orange-500 ml-2">🎯</span> ۱۰۰۰ ملک در سیستم</li>
-         <li class="flex items-center"><span class="text-orange-500 ml-2">🎯</span> ۵۰۰ کاربر فعال</li>
-         <li class="flex items-center"><span class="text-orange-500 ml-2">🎯</span> ۱۰ معامله موفق</li>
+         <li class="flex items-center text-sm md:text-base"><span class="text-orange-500 ml-2">🎯</span> ۱۰۰۰ ملک در سیستم</li>
+         <li class="flex items-center text-sm md:text-base"><span class="text-orange-500 ml-2">🎯</span> ۵۰۰ کاربر فعال</li>
+         <li class="flex items-center text-sm md:text-base"><span class="text-orange-500 ml-2">🎯</span> ۱۰ معامله موفق</li>
         </ul>
        </div>
       </div>
      </div><!-- Phase 2: Growth -->
-     <div class="phase-card bg-white p-8 rounded-2xl card-shadow border-green-500">
+     <div class="phase-card bg-white p-6 md:p-8 rounded-2xl card-shadow border-green-500">
       <div class="flex items-center mb-6">
-       <div class="bg-green-500 text-white w-12 h-12 rounded-full flex items-center justify-center text-xl font-bold ml-4">
+       <div class="bg-green-500 text-white w-10 h-10 md:w-12 md:h-12 rounded-full flex items-center justify-center text-lg md:text-xl font-bold ml-4">
         ۲
        </div>
        <div>
-        <h3 class="text-2xl font-bold text-gray-800">فاز رشد - گسترش</h3>
-        <p class="text-gray-600">مدت: ۶ ماه | بودجه: ۲۰۰ میلیون تومان</p>
+        <h3 class="text-xl md:text-2xl font-bold text-gray-800">فاز رشد - گسترش</h3>
+        <p class="text-gray-600 text-sm md:text-base">مدت: ۶ ماه | بودجه: ۲۰۰ میلیون تومان</p>
        </div>
       </div>
-      <div class="grid md:grid-cols-3 gap-6">
+      <div class="grid md:grid-cols-3 gap-4 md:gap-6">
        <div>
-        <h4 class="text-lg font-bold mb-3 text-green-600">تکنولوژی:</h4>
-        <ul class="space-y-1 text-sm">
+        <h4 class="text-base md:text-lg font-bold mb-3 text-green-600">تکنولوژی:</h4>
+        <ul class="space-y-1 text-xs md:text-sm">
          <li>• هوش مصنوعی تشخیص تصاویر</li>
          <li>• سیستم پیشنهاد هوشمند</li>
          <li>• چت‌بات پشتیبانی</li>
@@ -227,8 +241,8 @@
         </ul>
        </div>
        <div>
-        <h4 class="text-lg font-bold mb-3 text-green-600">بازاریابی:</h4>
-        <ul class="space-y-1 text-sm">
+        <h4 class="text-base md:text-lg font-bold mb-3 text-green-600">بازاریابی:</h4>
+        <ul class="space-y-1 text-xs md:text-sm">
          <li>• سئو و بهینه‌سازی</li>
          <li>• تبلیغات گوگل</li>
          <li>• شبکه‌های اجتماعی</li>
@@ -236,8 +250,8 @@
         </ul>
        </div>
        <div>
-        <h4 class="text-lg font-bold mb-3 text-green-600">اهداف:</h4>
-        <ul class="space-y-1 text-sm">
+        <h4 class="text-base md:text-lg font-bold mb-3 text-green-600">اهداف:</h4>
+        <ul class="space-y-1 text-xs md:text-sm">
          <li>• ۱۰,۰۰۰ ملک</li>
          <li>• ۵,۰۰۰ کاربر</li>
          <li>• ۱۰۰ معامله/ماه</li>
@@ -246,22 +260,22 @@
        </div>
       </div>
      </div><!-- Phase 3: Scale -->
-     <div class="phase-card bg-white p-8 rounded-2xl card-shadow border-purple-500">
+     <div class="phase-card bg-white p-6 md:p-8 rounded-2xl card-shadow border-purple-500">
       <div class="flex items-center mb-6">
-       <div class="bg-purple-500 text-white w-12 h-12 rounded-full flex items-center justify-center text-xl font-bold ml-4">
+       <div class="bg-purple-500 text-white w-10 h-10 md:w-12 md:h-12 rounded-full flex items-center justify-center text-lg md:text-xl font-bold ml-4">
         ۳
        </div>
        <div>
-        <h3 class="text-2xl font-bold text-gray-800">فاز مقیاس - دیوار املاک</h3>
-        <p class="text-gray-600">مدت: ۱۲ ماه | بودجه: ۱ میلیارد تومان</p>
+        <h3 class="text-xl md:text-2xl font-bold text-gray-800">فاز مقیاس - دیوار املاک</h3>
+        <p class="text-gray-600 text-sm md:text-base">مدت: ۱۲ ماه | بودجه: ۱ میلیارد تومان</p>
        </div>
       </div>
-      <div class="bg-gradient-to-r from-purple-50 to-pink-50 p-6 rounded-xl">
-       <h4 class="text-xl font-bold mb-4 text-purple-700">ویژگی‌های انقلابی:</h4>
-       <div class="grid md:grid-cols-2 gap-6">
+      <div class="bg-gradient-to-r from-purple-50 to-pink-50 p-4 md:p-6 rounded-xl">
+       <h4 class="text-lg md:text-xl font-bold mb-4 text-purple-700">ویژگی‌های انقلابی:</h4>
+       <div class="grid lg:grid-cols-2 gap-4 md:gap-6">
         <div>
-         <h5 class="font-bold text-purple-600 mb-2">🤖 هوش مصنوعی پیشرفته:</h5>
-         <ul class="text-sm space-y-1">
+         <h5 class="font-bold text-purple-600 mb-2 text-sm md:text-base">🤖 هوش مصنوعی پیشرفته:</h5>
+         <ul class="text-xs md:text-sm space-y-1">
           <li>• تولید تصاویر از توضیحات</li>
           <li>• تخمین قیمت هوشمند</li>
           <li>• تحلیل بازار املاک</li>
@@ -269,8 +283,8 @@
          </ul>
         </div>
         <div>
-         <h5 class="font-bold text-purple-600 mb-2">🏢 پلتفرم B2B:</h5>
-         <ul class="text-sm space-y-1">
+         <h5 class="font-bold text-purple-600 mb-2 text-sm md:text-base">🏢 پلتفرم B2B:</h5>
+         <ul class="text-xs md:text-sm space-y-1">
           <li>• پنل اختصاصی املاک‌ها</li>
           <li>• مدیریت مشتریان (CRM)</li>
           <li>• گزارش‌گیری پیشرفته</li>
@@ -283,113 +297,113 @@
     </div>
    </div>
   </section><!-- Revenue Model -->
-  <section class="py-16 bg-gray-100">
-   <div class="container mx-auto px-6">
-    <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">مدل درآمدزایی</h2>
-    <div class="grid md:grid-cols-4 gap-6">
-     <div class="bg-white p-6 rounded-2xl card-shadow text-center hover-scale">
-      <div class="text-4xl mb-4">
+  <section class="py-12 md:py-16 bg-gray-100">
+   <div class="container mx-auto px-4 md:px-6">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-8 md:mb-12 text-gray-800">مدل درآمدزایی</h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+     <div class="bg-white p-4 md:p-6 rounded-2xl card-shadow text-center hover-scale">
+      <div class="text-3xl md:text-4xl mb-4">
        💳
       </div>
-      <h3 class="text-xl font-bold mb-2">اشتراک املاک‌ها</h3>
-      <p class="text-gray-600 text-sm">۵۰۰ هزار تومان/ماه</p>
-      <div class="mt-4 text-2xl font-bold text-green-600">
+      <h3 class="text-lg md:text-xl font-bold mb-2">اشتراک املاک‌ها</h3>
+      <p class="text-gray-600 text-xs md:text-sm">۵۰۰ هزار تومان/ماه</p>
+      <div class="mt-4 text-xl md:text-2xl font-bold text-green-600">
        ۱۰ میلیارد/سال
       </div>
      </div>
-     <div class="bg-white p-6 rounded-2xl card-shadow text-center hover-scale">
-      <div class="text-4xl mb-4">
+     <div class="bg-white p-4 md:p-6 rounded-2xl card-shadow text-center hover-scale">
+      <div class="text-3xl md:text-4xl mb-4">
        📢
       </div>
-      <h3 class="text-xl font-bold mb-2">تبلیغات</h3>
-      <p class="text-gray-600 text-sm">بنر و محتوای ویژه</p>
-      <div class="mt-4 text-2xl font-bold text-blue-600">
+      <h3 class="text-lg md:text-xl font-bold mb-2">تبلیغات</h3>
+      <p class="text-gray-600 text-xs md:text-sm">بنر و محتوای ویژه</p>
+      <div class="mt-4 text-xl md:text-2xl font-bold text-blue-600">
        ۵ میلیارد/سال
       </div>
      </div>
-     <div class="bg-white p-6 rounded-2xl card-shadow text-center hover-scale">
-      <div class="text-4xl mb-4">
+     <div class="bg-white p-4 md:p-6 rounded-2xl card-shadow text-center hover-scale">
+      <div class="text-3xl md:text-4xl mb-4">
        🏆
       </div>
-      <h3 class="text-xl font-bold mb-2">سرویس پریمیوم</h3>
-      <p class="text-gray-600 text-sm">ویژگی‌های اضافی</p>
-      <div class="mt-4 text-2xl font-bold text-purple-600">
+      <h3 class="text-lg md:text-xl font-bold mb-2">سرویس پریمیوم</h3>
+      <p class="text-gray-600 text-xs md:text-sm">ویژگی‌های اضافی</p>
+      <div class="mt-4 text-xl md:text-2xl font-bold text-purple-600">
        ۳ میلیارد/سال
       </div>
      </div>
-     <div class="bg-white p-6 rounded-2xl card-shadow text-center hover-scale">
-      <div class="text-4xl mb-4">
+     <div class="bg-white p-4 md:p-6 rounded-2xl card-shadow text-center hover-scale">
+      <div class="text-3xl md:text-4xl mb-4">
        🤝
       </div>
-      <h3 class="text-xl font-bold mb-2">کمیسیون</h3>
-      <p class="text-gray-600 text-sm">درصدی از معاملات</p>
-      <div class="mt-4 text-2xl font-bold text-orange-600">
+      <h3 class="text-lg md:text-xl font-bold mb-2">کمیسیون</h3>
+      <p class="text-gray-600 text-xs md:text-sm">درصدی از معاملات</p>
+      <div class="mt-4 text-xl md:text-2xl font-bold text-orange-600">
        ۷ میلیارد/سال
       </div>
      </div>
     </div>
-    <div class="text-center mt-12">
-     <div class="bg-gradient-to-r from-green-500 to-blue-600 text-white p-8 rounded-2xl inline-block">
-      <h3 class="text-3xl font-bold mb-2">کل درآمد پیش‌بینی شده</h3>
-      <div class="text-5xl font-bold">
+    <div class="text-center mt-8 md:mt-12">
+     <div class="bg-gradient-to-r from-green-500 to-blue-600 text-white p-6 md:p-8 rounded-2xl inline-block">
+      <h3 class="text-2xl md:text-3xl font-bold mb-2">کل درآمد پیش‌بینی شده</h3>
+      <div class="text-3xl md:text-5xl font-bold">
        ۲۵ میلیارد تومان/سال
       </div>
-      <p class="mt-2 opacity-90">در فاز کامل توسعه</p>
+      <p class="mt-2 opacity-90 text-sm md:text-base">در فاز کامل توسعه</p>
      </div>
     </div>
    </div>
   </section><!-- Technology Stack -->
-  <section class="py-16 bg-white">
-   <div class="container mx-auto px-6">
-    <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">پشته تکنولوژی</h2>
-    <div class="grid md:grid-cols-3 gap-8">
+  <section class="py-12 md:py-16 bg-white">
+   <div class="container mx-auto px-4 md:px-6">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-8 md:mb-12 text-gray-800">پشته تکنولوژی</h2>
+    <div class="grid md:grid-cols-3 gap-6 md:gap-8">
      <div class="text-center">
-      <h3 class="text-2xl font-bold mb-6 text-blue-600">Frontend</h3>
+      <h3 class="text-xl md:text-2xl font-bold mb-6 text-blue-600">Frontend</h3>
       <div class="space-y-4">
-       <div class="bg-blue-50 p-4 rounded-lg">
+       <div class="bg-blue-50 p-3 md:p-4 rounded-lg text-sm md:text-base">
         React.js / Next.js
        </div>
-       <div class="bg-blue-50 p-4 rounded-lg">
+       <div class="bg-blue-50 p-3 md:p-4 rounded-lg text-sm md:text-base">
         TypeScript
        </div>
-       <div class="bg-blue-50 p-4 rounded-lg">
+       <div class="bg-blue-50 p-3 md:p-4 rounded-lg text-sm md:text-base">
         Tailwind CSS
        </div>
-       <div class="bg-blue-50 p-4 rounded-lg">
+       <div class="bg-blue-50 p-3 md:p-4 rounded-lg text-sm md:text-base">
         PWA Support
        </div>
       </div>
      </div>
      <div class="text-center">
-      <h3 class="text-2xl font-bold mb-6 text-green-600">Backend</h3>
+      <h3 class="text-xl md:text-2xl font-bold mb-6 text-green-600">Backend</h3>
       <div class="space-y-4">
-       <div class="bg-green-50 p-4 rounded-lg">
+       <div class="bg-green-50 p-3 md:p-4 rounded-lg text-sm md:text-base">
         Node.js / Express
        </div>
-       <div class="bg-green-50 p-4 rounded-lg">
+       <div class="bg-green-50 p-3 md:p-4 rounded-lg text-sm md:text-base">
         PostgreSQL
        </div>
-       <div class="bg-green-50 p-4 rounded-lg">
+       <div class="bg-green-50 p-3 md:p-4 rounded-lg text-sm md:text-base">
         Redis Cache
        </div>
-       <div class="bg-green-50 p-4 rounded-lg">
+       <div class="bg-green-50 p-3 md:p-4 rounded-lg text-sm md:text-base">
         Elasticsearch
        </div>
       </div>
      </div>
      <div class="text-center">
-      <h3 class="text-2xl font-bold mb-6 text-purple-600">AI &amp; Cloud</h3>
+      <h3 class="text-xl md:text-2xl font-bold mb-6 text-purple-600">AI &amp; Cloud</h3>
       <div class="space-y-4">
-       <div class="bg-purple-50 p-4 rounded-lg">
+       <div class="bg-purple-50 p-3 md:p-4 rounded-lg text-sm md:text-base">
         OpenAI GPT
        </div>
-       <div class="bg-purple-50 p-4 rounded-lg">
+       <div class="bg-purple-50 p-3 md:p-4 rounded-lg text-sm md:text-base">
         Computer Vision
        </div>
-       <div class="bg-purple-50 p-4 rounded-lg">
+       <div class="bg-purple-50 p-3 md:p-4 rounded-lg text-sm md:text-base">
         AWS / Docker
        </div>
-       <div class="bg-purple-50 p-4 rounded-lg">
+       <div class="bg-purple-50 p-3 md:p-4 rounded-lg text-sm md:text-base">
         Microservices
        </div>
       </div>
@@ -397,104 +411,104 @@
     </div>
    </div>
   </section><!-- Investment Options -->
-  <section class="py-16 bg-gray-100">
-   <div class="container mx-auto px-6">
-    <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">گزینه‌های سرمایه‌گذاری</h2>
-    <div class="grid md:grid-cols-3 gap-8"><!-- Starter Package -->
-     <div class="bg-white p-8 rounded-2xl card-shadow hover-scale border-t-4 border-blue-500">
+  <section class="py-12 md:py-16 bg-gray-100">
+   <div class="container mx-auto px-4 md:px-6">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-8 md:mb-12 text-gray-800">گزینه‌های سرمایه‌گذاری</h2>
+    <div class="grid lg:grid-cols-3 gap-6 md:gap-8"><!-- Starter Package -->
+     <div class="bg-white p-6 md:p-8 rounded-2xl card-shadow hover-scale border-t-4 border-blue-500">
       <div class="text-center">
-       <h3 class="text-2xl font-bold mb-4 text-blue-600">پکیج استارتر</h3>
-       <div class="text-4xl font-bold mb-6 text-gray-800">
+       <h3 class="text-xl md:text-2xl font-bold mb-4 text-blue-600">پکیج استارتر</h3>
+       <div class="text-3xl md:text-4xl font-bold mb-6 text-gray-800">
         ۵۰ میلیون
        </div>
-       <p class="text-gray-600 mb-8">فقط فاز بتا</p>
+       <p class="text-gray-600 mb-6 md:mb-8 text-sm md:text-base">فقط فاز بتا</p>
       </div>
-      <ul class="space-y-3 mb-8">
-       <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> سایت کامل</li>
-       <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> پنل مدیریت</li>
-       <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> سئو پایه</li>
-       <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> پشتیبانی ۳ ماه</li>
-      </ul><button class="w-full bg-blue-500 text-white py-3 rounded-lg font-bold hover:bg-blue-600 transition-colors"> انتخاب پکیج </button>
+      <ul class="space-y-3 mb-6 md:mb-8">
+       <li class="flex items-center text-sm md:text-base"><span class="text-green-500 ml-2">✓</span> سایت کامل</li>
+       <li class="flex items-center text-sm md:text-base"><span class="text-green-500 ml-2">✓</span> پنل مدیریت</li>
+       <li class="flex items-center text-sm md:text-base"><span class="text-green-500 ml-2">✓</span> سئو پایه</li>
+       <li class="flex items-center text-sm md:text-base"><span class="text-green-500 ml-2">✓</span> پشتیبانی ۳ ماه</li>
+      </ul><button class="w-full bg-blue-500 text-white py-3 rounded-lg font-bold hover:bg-blue-600 transition-colors text-sm md:text-base"> انتخاب پکیج </button>
      </div><!-- Growth Package -->
-     <div class="bg-white p-8 rounded-2xl card-shadow hover-scale border-t-4 border-green-500 transform scale-105">
+     <div class="bg-white p-6 md:p-8 rounded-2xl card-shadow hover-scale border-t-4 border-green-500 lg:transform lg:scale-105">
       <div class="text-center">
-       <div class="bg-green-500 text-white px-4 py-1 rounded-full text-sm mb-4 inline-block">
+       <div class="bg-green-500 text-white px-4 py-1 rounded-full text-xs md:text-sm mb-4 inline-block">
         پیشنهاد ویژه
        </div>
-       <h3 class="text-2xl font-bold mb-4 text-green-600">پکیج رشد</h3>
-       <div class="text-4xl font-bold mb-6 text-gray-800">
+       <h3 class="text-xl md:text-2xl font-bold mb-4 text-green-600">پکیج رشد</h3>
+       <div class="text-3xl md:text-4xl font-bold mb-6 text-gray-800">
         ۲۵۰ میلیون
        </div>
-       <p class="text-gray-600 mb-8">فاز بتا + رشد</p>
+       <p class="text-gray-600 mb-6 md:mb-8 text-sm md:text-base">فاز بتا + رشد</p>
       </div>
-      <ul class="space-y-3 mb-8">
-       <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> همه چیز استارتر</li>
-       <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> اپلیکیشن موبایل</li>
-       <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> هوش مصنوعی</li>
-       <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> بازاریابی دیجیتال</li>
-       <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> پشتیبانی ۹ ماه</li>
-      </ul><button class="w-full bg-green-500 text-white py-3 rounded-lg font-bold hover:bg-green-600 transition-colors"> انتخاب پکیج </button>
+      <ul class="space-y-3 mb-6 md:mb-8">
+       <li class="flex items-center text-sm md:text-base"><span class="text-green-500 ml-2">✓</span> همه چیز استارتر</li>
+       <li class="flex items-center text-sm md:text-base"><span class="text-green-500 ml-2">✓</span> اپلیکیشن موبایل</li>
+       <li class="flex items-center text-sm md:text-base"><span class="text-green-500 ml-2">✓</span> هوش مصنوعی</li>
+       <li class="flex items-center text-sm md:text-base"><span class="text-green-500 ml-2">✓</span> بازاریابی دیجیتال</li>
+       <li class="flex items-center text-sm md:text-base"><span class="text-green-500 ml-2">✓</span> پشتیبانی ۹ ماه</li>
+      </ul><button class="w-full bg-green-500 text-white py-3 rounded-lg font-bold hover:bg-green-600 transition-colors text-sm md:text-base"> انتخاب پکیج </button>
      </div><!-- Enterprise Package -->
-     <div class="bg-white p-8 rounded-2xl card-shadow hover-scale border-t-4 border-purple-500">
+     <div class="bg-white p-6 md:p-8 rounded-2xl card-shadow hover-scale border-t-4 border-purple-500">
       <div class="text-center">
-       <h3 class="text-2xl font-bold mb-4 text-purple-600">پکیج سازمانی</h3>
-       <div class="text-4xl font-bold mb-6 text-gray-800">
+       <h3 class="text-xl md:text-2xl font-bold mb-4 text-purple-600">پکیج سازمانی</h3>
+       <div class="text-3xl md:text-4xl font-bold mb-6 text-gray-800">
         ۱.۲۵ میلیارد
        </div>
-       <p class="text-gray-600 mb-8">همه فازها</p>
+       <p class="text-gray-600 mb-6 md:mb-8 text-sm md:text-base">همه فازها</p>
       </div>
-      <ul class="space-y-3 mb-8">
-       <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> پلتفرم کامل</li>
-       <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> هوش مصنوعی پیشرفته</li>
-       <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> مقیاس‌پذیری ملی</li>
-       <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> شراکت درآمد</li>
-       <li class="flex items-center"><span class="text-green-500 ml-2">✓</span> پشتیبانی ۲ سال</li>
-      </ul><button class="w-full bg-purple-500 text-white py-3 rounded-lg font-bold hover:bg-purple-600 transition-colors"> انتخاب پکیج </button>
+      <ul class="space-y-3 mb-6 md:mb-8">
+       <li class="flex items-center text-sm md:text-base"><span class="text-green-500 ml-2">✓</span> پلتفرم کامل</li>
+       <li class="flex items-center text-sm md:text-base"><span class="text-green-500 ml-2">✓</span> هوش مصنوعی پیشرفته</li>
+       <li class="flex items-center text-sm md:text-base"><span class="text-green-500 ml-2">✓</span> مقیاس‌پذیری ملی</li>
+       <li class="flex items-center text-sm md:text-base"><span class="text-green-500 ml-2">✓</span> شراکت درآمد</li>
+       <li class="flex items-center text-sm md:text-base"><span class="text-green-500 ml-2">✓</span> پشتیبانی ۲ سال</li>
+      </ul><button class="w-full bg-purple-500 text-white py-3 rounded-lg font-bold hover:bg-purple-600 transition-colors text-sm md:text-base"> انتخاب پکیج </button>
      </div>
     </div>
    </div>
   </section><!-- Risk Analysis -->
-  <section class="py-16 bg-white">
-   <div class="container mx-auto px-6">
-    <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">تحلیل ریسک و فرصت</h2>
-    <div class="grid md:grid-cols-2 gap-12">
+  <section class="py-12 md:py-16 bg-white">
+   <div class="container mx-auto px-4 md:px-6">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-8 md:mb-12 text-gray-800">تحلیل ریسک و فرصت</h2>
+    <div class="grid lg:grid-cols-2 gap-8 md:gap-12">
      <div>
-      <h3 class="text-2xl font-bold mb-6 text-green-600">فرصت‌ها 📈</h3>
+      <h3 class="text-xl md:text-2xl font-bold mb-6 text-green-600">فرصت‌ها 📈</h3>
       <div class="space-y-4">
        <div class="bg-green-50 p-4 rounded-lg border-r-4 border-green-500">
-        <h4 class="font-bold">بازار در حال رشد</h4>
-        <p class="text-sm text-gray-600">دیجیتالی شدن صنعت املاک</p>
+        <h4 class="font-bold text-sm md:text-base">بازار در حال رشد</h4>
+        <p class="text-xs md:text-sm text-gray-600">دیجیتالی شدن صنعت املاک</p>
        </div>
        <div class="bg-green-50 p-4 rounded-lg border-r-4 border-green-500">
-        <h4 class="font-bold">تکنولوژی پیشرفته</h4>
-        <p class="text-sm text-gray-600">هوش مصنوعی و اتوماسیون</p>
+        <h4 class="font-bold text-sm md:text-base">تکنولوژی پیشرفته</h4>
+        <p class="text-xs md:text-sm text-gray-600">هوش مصنوعی و اتوماسیون</p>
        </div>
        <div class="bg-green-50 p-4 rounded-lg border-r-4 border-green-500">
-        <h4 class="font-bold">مدل کسب‌وکار اثبات شده</h4>
-        <p class="text-sm text-gray-600">موفقیت در سایر کشورها</p>
+        <h4 class="font-bold text-sm md:text-base">مدل کسب‌وکار اثبات شده</h4>
+        <p class="text-xs md:text-sm text-gray-600">موفقیت در سایر کشورها</p>
        </div>
       </div>
      </div>
      <div>
-      <h3 class="text-2xl font-bold mb-6 text-red-600">ریسک‌ها ⚠️</h3>
+      <h3 class="text-xl md:text-2xl font-bold mb-6 text-red-600">ریسک‌ها ⚠️</h3>
       <div class="space-y-4">
        <div class="bg-red-50 p-4 rounded-lg border-r-4 border-red-500">
-        <h4 class="font-bold">رقابت شدید</h4>
-        <p class="text-sm text-gray-600">ورود غول‌های تکنولوژی</p>
+        <h4 class="font-bold text-sm md:text-base">رقابت شدید</h4>
+        <p class="text-xs md:text-sm text-gray-600">ورود غول‌های تکنولوژی</p>
         <div class="text-xs text-green-600 mt-1">
          راه‌حل: تمرکز بر نوآوری
         </div>
        </div>
        <div class="bg-red-50 p-4 rounded-lg border-r-4 border-red-500">
-        <h4 class="font-bold">تغییرات قانونی</h4>
-        <p class="text-sm text-gray-600">مقررات جدید دولتی</p>
+        <h4 class="font-bold text-sm md:text-base">تغییرات قانونی</h4>
+        <p class="text-xs md:text-sm text-gray-600">مقررات جدید دولتی</p>
         <div class="text-xs text-green-600 mt-1">
          راه‌حل: انطباق سریع
         </div>
        </div>
        <div class="bg-red-50 p-4 rounded-lg border-r-4 border-red-500">
-        <h4 class="font-bold">وابستگی به تکنولوژی</h4>
-        <p class="text-sm text-gray-600">نیاز به به‌روزرسانی مداوم</p>
+        <h4 class="font-bold text-sm md:text-base">وابستگی به تکنولوژی</h4>
+        <p class="text-xs md:text-sm text-gray-600">نیاز به به‌روزرسانی مداوم</p>
         <div class="text-xs text-green-600 mt-1">
          راه‌حل: تیم R&amp;D قوی
         </div>
@@ -504,35 +518,35 @@
     </div>
    </div>
   </section><!-- Timeline -->
-  <section class="py-16 bg-gray-100">
-   <div class="container mx-auto px-6">
-    <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">جدول زمانی اجرا</h2>
+  <section class="py-12 md:py-16 bg-gray-100">
+   <div class="container mx-auto px-4 md:px-6">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-8 md:mb-12 text-gray-800">جدول زمانی اجرا</h2>
     <div class="max-w-4xl mx-auto">
      <div class="relative">
       <div class="absolute right-4 top-0 bottom-0 w-0.5 bg-gray-300"></div>
-      <div class="space-y-8">
-       <div class="timeline-item pr-12">
-        <div class="bg-white p-6 rounded-lg card-shadow">
-         <div class="flex justify-between items-center mb-4">
-          <h3 class="text-xl font-bold">ماه ۱-۳: فاز بتا</h3><span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">در حال اجرا</span>
+      <div class="space-y-6 md:space-y-8">
+       <div class="timeline-item pr-8 md:pr-12">
+        <div class="bg-white p-4 md:p-6 rounded-lg card-shadow">
+         <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center mb-4">
+          <h3 class="text-lg md:text-xl font-bold">ماه ۱-۳: فاز بتا</h3><span class="bg-orange-100 text-orange-800 px-3 py-1 rounded-full text-xs md:text-sm mt-2 sm:mt-0 self-start">منتظر تایید</span>
          </div>
-         <p class="text-gray-600">طراحی، توسعه و راه‌اندازی نسخه اولیه</p>
+         <p class="text-gray-600 text-sm md:text-base">طراحی، توسعه و راه‌اندازی نسخه اولیه</p>
         </div>
        </div>
-       <div class="timeline-item pr-12">
-        <div class="bg-white p-6 rounded-lg card-shadow">
-         <div class="flex justify-between items-center mb-4">
-          <h3 class="text-xl font-bold">ماه ۴-۹: فاز رشد</h3><span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm">آماده شروع</span>
+       <div class="timeline-item pr-8 md:pr-12">
+        <div class="bg-white p-4 md:p-6 rounded-lg card-shadow">
+         <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center mb-4">
+          <h3 class="text-lg md:text-xl font-bold">ماه ۴-۹: فاز رشد</h3><span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-xs md:text-sm mt-2 sm:mt-0 self-start">برنامه‌ریزی شده</span>
          </div>
-         <p class="text-gray-600">اضافه کردن ویژگی‌های پیشرفته و گسترش</p>
+         <p class="text-gray-600 text-sm md:text-base">اضافه کردن ویژگی‌های پیشرفته و گسترش</p>
         </div>
        </div>
-       <div class="timeline-item pr-12">
-        <div class="bg-white p-6 rounded-lg card-shadow">
-         <div class="flex justify-between items-center mb-4">
-          <h3 class="text-xl font-bold">ماه ۱۰-۲۱: فاز مقیاس</h3><span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">آینده</span>
+       <div class="timeline-item pr-8 md:pr-12">
+        <div class="bg-white p-4 md:p-6 rounded-lg card-shadow">
+         <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center mb-4">
+          <h3 class="text-lg md:text-xl font-bold">ماه ۱۰-۲۱: فاز مقیاس</h3><span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-xs md:text-sm mt-2 sm:mt-0 self-start">برنامه‌ریزی شده</span>
          </div>
-         <p class="text-gray-600">تبدیل به بزرگترین پلتفرم املاک ایران</p>
+         <p class="text-gray-600 text-sm md:text-base">تبدیل به بزرگترین پلتفرم املاک ایران</p>
         </div>
        </div>
       </div>
@@ -540,21 +554,21 @@
     </div>
    </div>
   </section><!-- Call to Action -->
-  <section class="py-16 gradient-bg text-white">
-   <div class="container mx-auto px-6 text-center">
-    <h2 class="text-4xl md:text-5xl font-bold mb-6">آماده شروع انقلاب املاک؟</h2>
-    <p class="text-xl mb-8 opacity-90 max-w-2xl mx-auto">با ما همراه شوید و بخشی از آینده صنعت املاک ایران باشید</p>
-    <div class="flex flex-col md:flex-row gap-4 justify-center"><button class="bg-white text-blue-600 px-8 py-4 rounded-lg font-bold text-lg hover:bg-gray-100 transition-colors"> 📞 تماس فوری </button> <button class="bg-blue-600 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-blue-700 transition-colors border-2 border-white"> 📧 درخواست جلسه </button>
+  <section class="py-12 md:py-16 gradient-bg text-white">
+   <div class="container mx-auto px-4 md:px-6 text-center">
+    <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-6">آماده شروع انقلاب املاک؟</h2>
+    <p class="text-lg md:text-xl mb-8 opacity-90 max-w-2xl mx-auto">با ما همراه شوید و بخشی از آینده صنعت املاک ایران باشید</p>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center"><a href="tel:+989019197082" class="bg-white text-blue-600 px-6 md:px-8 py-3 md:py-4 rounded-lg font-bold text-base md:text-lg hover:bg-gray-100 transition-colors text-center"> 📞 تماس فوری </a> <a href="https://mhmdshbni80.github.io/mohammad-shabani-portfolio/" target="_blank" rel="noopener noreferrer" class="bg-blue-600 text-white px-6 md:px-8 py-3 md:py-4 rounded-lg font-bold text-base md:text-lg hover:bg-blue-700 transition-colors border-2 border-white text-center"> 📧 درخواست جلسه </a>
     </div>
-    <div class="mt-8 text-sm opacity-75">
+    <div class="mt-6 md:mt-8 text-xs md:text-sm opacity-75">
      ⏰ پیشنهاد محدود - تا پایان ماه معتبر است
     </div>
    </div>
   </section><!-- Footer -->
-  <footer class="bg-gray-800 text-white py-8">
-   <div class="container mx-auto px-6 text-center">
-    <p class="mb-4">© ۱۴۰۴ مسکن‌یاب - آینده املاک ایران</p>
-    <div class="flex justify-center space-x-6"><a href="#" class="hover:text-blue-400">تلگرام</a> <a href="#" class="hover:text-blue-400">واتساپ</a> <a href="#" class="hover:text-blue-400">ایمیل</a>
+  <footer class="bg-gray-800 text-white py-6 md:py-8">
+   <div class="container mx-auto px-4 md:px-6 text-center">
+    <p class="mb-4 text-sm md:text-base">© ۱۴۰۴ مسکن‌یاب - آینده املاک ایران</p>
+    <div class="flex justify-center gap-4 md:gap-6"><a href="https://t.me/np_ty" target="_blank" rel="noopener noreferrer" class="hover:text-blue-400 transition-colors text-sm md:text-base">تلگرام</a> <a href="https://wa.me/989019197082" target="_blank" rel="noopener noreferrer" class="hover:text-green-400 transition-colors text-sm md:text-base">واتساپ</a> <a href="mailto:mhmdshbni80@gmail.com" class="hover:text-red-400 transition-colors text-sm md:text-base">ایمیل</a>
     </div>
    </div>
   </footer>
@@ -632,5 +646,5 @@
             observer.observe(el);
         });
     </script>
- <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'996568fde2ed49b7',t:'MTc2MTc2OTYxMC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'99659ce15008d364',t:'MTc2MTc3MTczNS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
